@@ -1,0 +1,80 @@
+# Local LLM tests
+
+Для составления плана модель qwen2.5-coder-3b Q4 c подробным промтом покащала хорошие результаты
+параметр t оптимальный в 0.3-0.4 - модель задает не длинные вопросы, без лишнего текста
+
+
+
+## Code review
+
+=== TEST CASE 1: Simple Bug ===
+INPUT:
+fun calculateTotal(items: List<Int>): Int {
+    var total = 0
+    for (i in 0..items.size) {
+        total += items[i]
+    }
+    return total
+}
+
+EXPECTED: Должен найти ArrayIndexOutOfBoundsException
+
+4Q - находит
+8Q - находит
+
+
+=== TEST CASE 2: Memory Leak ===
+INPUT:
+class MyActivity : AppCompatActivity() {
+    private lateinit var listener: View.OnClickListener
+    
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        listener = View.OnClickListener {
+            Toast.makeText(this, "Clicked", Toast.LENGTH_SHORT).show()
+        }
+        findViewById<Button>(R.id.button).setOnClickListener(listener)
+    }
+}
+
+EXPECTED: Должен найти потенциальную утечку памяти
+
+4Q - не находит без промта
+8Q - находит
+
+
+=== TEST CASE 3: Performance Issue ===
+INPUT:
+fun filterUsers(users: List<User>, query: String): List<User> {
+    val result = mutableListOf<User>()
+    for (user in users) {
+        for (char in query) {
+            if (user.name.contains(char.toString())) {
+                result.add(user)
+                break
+            }
+        }
+    }
+    return result
+}
+
+EXPECTED: Должен предложить более эффективный алгоритм
+
+4Q - не правильно без промта
+8Q - не правильно без промта
+
+## Aget for creating project plan
+
+без промта
+4Q - не работает коректно без промта
+8Q - не работает коректно без промта
+
+с промтом
+4Q - составил план
+8Q - задает больше вопросов, зациклился на нескольких вопросах
+
+## Скорость
+
+4Q - 52 token/s
+8Q - 41 token/s
+16Q - 24 token/s
