@@ -1,0 +1,27 @@
+timestamp,user_id,step,event
+2024-01-15 09:00:00,user_001,landing_page,view
+2024-01-15 09:00:15,user_001,signup_page,view
+2024-01-15 09:00:45,user_001,signup_form,submit
+2024-01-15 09:01:00,user_001,confirmation,view
+2024-01-15 09:05:00,user_002,landing_page,view
+2024-01-15 09:05:20,user_002,signup_page,view
+2024-01-15 09:10:00,user_003,landing_page,view
+2024-01-15 09:10:15,user_003,signup_page,view
+2024-01-15 09:10:45,user_003,signup_form,submit
+2024-01-15 09:15:00,user_004,landing_page,view
+2024-01-15 09:15:30,user_004,signup_page,view
+2024-01-15 09:16:00,user_004,signup_form,submit
+2024-01-15 09:16:15,user_004,confirmation,view
+2024-01-15 09:20:00,user_005,landing_page,view
+2024-01-15 09:25:00,user_006,landing_page,view
+2024-01-15 09:25:30,user_006,signup_page,view
+2024-01-15 09:26:00,user_006,signup_form,submit
+2024-01-15 09:30:00,user_007,landing_page,view
+2024-01-15 09:30:20,user_007,signup_page,view
+2024-01-15 09:30:50,user_007,signup_form,submit
+2024-01-15 09:31:05,user_007,confirmation,view
+2024-01-15 09:35:00,user_008,landing_page,view
+2024-01-15 09:35:15,user_008,signup_page,view
+2024-01-15 09:40:00,user_009,landing_page,view
+2024-01-15 09:45:00,user_010,landing_page,view
+2024-01-15 09:45:20,user_010,signup_page,view

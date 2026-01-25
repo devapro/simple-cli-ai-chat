@@ -1,0 +1,16 @@
+timestamp,error_type,error_message,severity,user_id
+2024-01-15 10:23:15,ConnectionError,Failed to connect to database,HIGH,user_001
+2024-01-15 10:25:42,ValidationError,Invalid email format,MEDIUM,user_002
+2024-01-15 10:28:33,ConnectionError,Failed to connect to database,HIGH,user_003
+2024-01-15 10:32:11,TimeoutError,Request timeout after 30s,HIGH,user_004
+2024-01-15 10:35:22,ValidationError,Password too short,LOW,user_005
+2024-01-15 10:38:45,ConnectionError,Failed to connect to database,HIGH,user_006
+2024-01-15 10:42:18,AuthError,Invalid credentials,MEDIUM,user_007
+2024-01-15 10:45:33,ValidationError,Invalid email format,MEDIUM,user_008
+2024-01-15 10:48:52,ConnectionError,Failed to connect to database,HIGH,user_009
+2024-01-15 10:51:23,TimeoutError,Request timeout after 30s,HIGH,user_010
+2024-01-15 10:54:41,ValidationError,Invalid phone number,LOW,user_011
+2024-01-15 10:57:15,ConnectionError,Failed to connect to database,HIGH,user_012
+2024-01-15 11:02:33,AuthError,Invalid credentials,MEDIUM,user_013
+2024-01-15 11:05:44,ValidationError,Invalid email format,MEDIUM,user_014
+2024-01-15 11:08:22,ConnectionError,Failed to connect to database,HIGH,user_015
